@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Indian Heritage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-landmark"></i> Indian Heritage
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Explore
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="ancient-india.html">Ancient India</a></li>
+                            <li><a class="dropdown-item" href="medieval-india.html">Medieval India</a></li>
+                            <li><a class="dropdown-item" href="modern-india.html">Modern India</a></li>
+                            <li><a class="dropdown-item" href="monuments.html">Monuments</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Learn</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="flashcards.html">Flashcards</a></li>
+                            <li><a class="dropdown-item" href="map.html">Interactive Map</a></li>
+                            <li><a class="dropdown-item" href="quiz.html">Quiz</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); padding-top: 100px;">
+        <div class="container py-5">
+            <h1 class="display-4 fw-bold text-white mb-3">Quiz Hub</h1>
+            <p class="lead text-white">Test your knowledge about Indian Heritage</p>
+        </div>
+    </section>
+
+    <!-- Quiz Selection Screen -->
+    <section class="quiz-selection py-5" id="quizSelection">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="mb-4">Select a Quiz to Begin</h2>
+                    <p class="lead text-muted mb-5">Choose your difficulty level and topic to start learning and testing yourself</p>
+                </div>
+            </div>
+
+            <div class="row g-4 mb-5">
+                <!-- Ancient India Quiz -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="quiz-card" onclick="startQuiz('ancient')">
+                        <div class="quiz-icon"><i class="fas fa-scroll"></i></div>
+                        <h4>Ancient India</h4>
+                        <div class="quiz-stats">
+                            <span class="stat"><i class="fas fa-question-circle"></i> 25 Questions</span>
+                            <span class="stat"><i class="fas fa-clock"></i> 15 minutes</span>
+                        </div>
+                        <p>Test your knowledge about Vedic period, Mauryan Empire, Gupta Age, and ancient Indian civilization</p>
+                        <button class="btn btn-primary btn-sm w-100 mt-3">Start Quiz</button>
+                    </div>
+                </div>
+
+                <!-- Medieval India Quiz -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="quiz-card" onclick="startQuiz('medieval')">
+                        <div class="quiz-icon"><i class="fas fa-chess-rook"></i></div>
+                        <h4>Medieval India</h4>
+                        <div class="quiz-stats">
+                            <span class="stat"><i class="fas fa-question-circle"></i> 25 Questions</span>
+                            <span class="stat"><i class="fas fa-clock"></i> 15 minutes</span>
+                        </div>
+                        <p>Explore the Islamic sultanates, Mughal Empire, and regional kingdoms of medieval India</p>
+                        <button class="btn btn-primary btn-sm w-100 mt-3">Start Quiz</button>
+                    </div>
+                </div>
+
+                <!-- Modern India Quiz -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="quiz-card" onclick="startQuiz('modern')">
+                        <div class="quiz-icon"><i class="fas fa-building"></i></div>
+                        <h4>Modern India</h4>
+                        <div class="quiz-stats">
+                            <span class="stat"><i class="fas fa-question-circle"></i> 25 Questions</span>
+                            <span class="stat"><i class="fas fa-clock"></i> 15 minutes</span>
+                        </div>
+                        <p>Learn about British rule, independence movement, and modern India's journey</p>
+                        <button class="btn btn-primary btn-sm w-100 mt-3">Start Quiz</button>
+                    </div>
+                </div>
+
+                <!-- Monuments Quiz -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="quiz-card" onclick="startQuiz('monuments')">
+                        <div class="quiz-icon"><i class="fas fa-gopuram"></i></div>
+                        <h4>Monuments & Heritage</h4>
+                        <div class="quiz-stats">
+                            <span class="stat"><i class="fas fa-question-circle"></i> 20 Questions</span>
+                            <span class="stat"><i class="fas fa-clock"></i> 12 minutes</span>
+                        </div>
+                        <p>Test your knowledge about India's magnificent monuments and heritage sites</p>
+                        <button class="btn btn-primary btn-sm w-100 mt-3">Start Quiz</button>
+                    </div>
+                </div>
+
+                <!-- Culture & Arts Quiz -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="quiz-card" onclick="startQuiz('culture')">
+                        <div class="quiz-icon"><i class="fas fa-palette"></i></div>
+                        <h4>Culture & Arts</h4>
+                        <div class="quiz-stats">
+                            <span class="stat"><i class="fas fa-question-circle"></i> 20 Questions</span>
+                            <span class="stat"><i class="fas fa-clock"></i> 12 minutes</span>
+                        </div>
+                        <p>Explore Indian classical dances, music, literature, and art forms</p>
+                        <button class="btn btn-primary btn-sm w-100 mt-3">Start Quiz</button>
+                    </div>
+                </div>
+
+                <!-- Philosophy Quiz (NEW) -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="quiz-card" onclick="startQuiz('philosophy')">
+                        <div class="quiz-icon"><i class="fas fa-lightbulb"></i></div>
+                        <h4>Philosophy & Religion</h4>
+                        <div class="quiz-stats">
+                            <span class="stat"><i class="fas fa-question-circle"></i> 15 Questions</span>
+                            <span class="stat"><i class="fas fa-clock"></i> 12 minutes</span>
+                        </div>
+                        <p>Hindu Darshanas, Buddhism, Jainism, Upanishads, and schools of thought</p>
+                        <button class="btn btn-primary btn-sm w-100 mt-3">Start Quiz</button>
+                    </div>
+                </div>
+
+                <!-- Science Quiz (NEW) -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="quiz-card" onclick="startQuiz('science')">
+                        <div class="quiz-icon"><i class="fas fa-microscope"></i></div>
+                        <h4>Science & Mathematics</h4>
+                        <div class="quiz-stats">
+                            <span class="stat"><i class="fas fa-question-circle"></i> 15 Questions</span>
+                            <span class="stat"><i class="fas fa-clock"></i> 12 minutes</span>
+                        </div>
+                        <p>Zero, Ayurveda, astronomy, metallurgy — India's scientific contributions</p>
+                        <button class="btn btn-primary btn-sm w-100 mt-3">Start Quiz</button>
+                    </div>
+                </div>
+
+                <!-- Mixed Quiz -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="quiz-card" onclick="startQuiz('mixed')">
+                        <div class="quiz-icon"><i class="fas fa-star"></i></div>
+                        <h4>Ultimate Challenge</h4>
+                        <div class="quiz-stats">
+                            <span class="stat"><i class="fas fa-question-circle"></i> 50 Questions</span>
+                            <span class="stat"><i class="fas fa-clock"></i> 30 minutes</span>
+                        </div>
+                        <p>Test your overall knowledge with questions from all topics. Are you ready?</p>
+                        <button class="btn btn-primary btn-sm w-100 mt-3">Start Quiz</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quiz Statistics -->
+            <div class="row mt-5 pt-5 border-top">
+                <div class="col-lg-3 col-sm-6 mb-4 text-center">
+                    <div class="stat-badge">
+                        <h3 class="text-primary">500+</h3>
+                        <p>Questions</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6 mb-4 text-center">
+                    <div class="stat-badge">
+                        <h3 class="text-success">6</h3>
+                        <p>Different Topics</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6 mb-4 text-center">
+                    <div class="stat-badge">
+                        <h3 class="text-info">Instant</h3>
+                        <p>Feedback</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6 mb-4 text-center">
+                    <div class="stat-badge">
+                        <h3 class="text-warning">Track</h3>
+                        <p>Your Progress</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Container (Hidden initially) -->
+    <section class="quiz-container py-5" id="quizContainer" style="display: none;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <!-- Timer and Progress -->
+                    <div class="quiz-header mb-4">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h4 id="quizTitle">Quiz</h4>
+                            <div class="timer-box">
+                                <i class="fas fa-hourglass-start"></i>
+                                <span id="timer">15:00</span>
+                            </div>
+                        </div>
+                        <div class="progress mt-3">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated" id="progressBar" style="width: 0%"></div>
+                        </div>
+                        <small class="text-muted">Question <span id="questionNumber">1</span> of <span id="totalQuestions">25</span></small>
+                    </div>
+
+                    <!-- Question Display -->
+                    <div class="question-box mb-4" id="questionBox">
+                        <h5 id="questionText">Question text here</h5>
+                        <div class="options mt-4" id="optionsContainer">
+                            <!-- Options will be generated here -->
+                        </div>
+                    </div>
+
+                    <!-- Navigation Buttons -->
+                    <div class="quiz-navigation">
+                        <button class="btn btn-secondary" id="prevBtn" onclick="previousQuestion()">
+                            <i class="fas fa-chevron-left"></i> Previous
+                        </button>
+                        <button class="btn btn-primary ms-auto" id="nextBtn" onclick="nextQuestion()">
+                            Next <i class="fas fa-chevron-right"></i>
+                        </button>
+                        <button class="btn btn-success ms-2" id="submitBtn" onclick="submitQuiz()" style="display: none;">
+                            Submit Quiz <i class="fas fa-check"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Quiz Sidebar -->
+                <div class="col-lg-4 ps-lg-4">
+                    <div class="quiz-sidebar">
+                        <h6 class="mb-3"><i class="fas fa-list"></i> Question Navigator</h6>
+                        <div class="question-navigator" id="questionNavigator">
+                            <!-- Question numbers will be generated here -->
+                        </div>
+                        <button class="btn btn-danger w-100 mt-4" onclick="exitQuiz()">
+                            <i class="fas fa-times"></i> Exit Quiz
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Screen -->
+    <section class="results-section py-5" id="resultsSection" style="display: none;">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-5">
+                        <div class="results-badge" id="resultBadge">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h2 class="mt-4" id="resultTitle">Quiz Completed!</h2>
+                        <p class="lead text-muted" id="resultMessage">Great job! Here's how you performed</p>
+                    </div>
+
+                    <div class="results-card">
+                        <div class="row text-center mb-5">
+                            <div class="col-md-3 mb-4">
+                                <div class="result-stat">
+                                    <h3 id="scoreDisplay">0%</h3>
+                                    <p>Your Score</p>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <div class="result-stat">
+                                    <h3 id="correctDisplay">0</h3>
+                                    <p>Correct Answers</p>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <div class="result-stat">
+                                    <h3 id="incorrectDisplay">0</h3>
+                                    <p>Incorrect Answers</p>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-4">
+                                <div class="result-stat">
+                                    <h3 id="timeDisplay">15:00</h3>
+                                    <p>Time Taken</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="performance-feedback mt-5">
+                            <h5 id="performanceTitle">Excellent Performance!</h5>
+                            <p id="performanceMessage">You have demonstrated outstanding knowledge about this topic.</p>
+                        </div>
+
+                        <!-- Detailed Results -->
+                        <div class="detailed-results mt-5" id="detailedResults">
+                            <!-- Will be populated with question details -->
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-5">
+                        <button class="btn btn-primary btn-lg me-3" onclick="retakeSameQuiz()">
+                            <i class="fas fa-redo"></i> Retake Quiz
+                        </button>
+                        <button class="btn btn-secondary btn-lg" onclick="backToSelection()">
+                            <i class="fas fa-home"></i> Back to Quizzes
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5 bg-dark text-white mt-5">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-md-3 mb-4">
+                    <h5>About</h5>
+                    <p>Indian Heritage is an educational platform dedicated to preserving and sharing India's rich cultural legacy.</p>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="ancient-india.html" class="text-decoration-none text-light">Ancient India</a></li>
+                        <li><a href="medieval-india.html" class="text-decoration-none text-light">Medieval India</a></li>
+                        <li><a href="modern-india.html" class="text-decoration-none text-light">Modern India</a></li>
+                        <li><a href="quiz.html" class="text-decoration-none text-light">Quiz</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Resources</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-decoration-none text-light">About Us</a></li>
+                        <li><a href="contact.html" class="text-decoration-none text-light">Contact</a></li>
+                        <li><a href="#" class="text-decoration-none text-light">Privacy Policy</a></li>
+                        <li><a href="#" class="text-decoration-none text-light">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Follow Us</h5>
+                    <div class="social-links">
+                        <a href="#" class="text-decoration-none text-light me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-decoration-none text-light me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-decoration-none text-light me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-decoration-none text-light"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-white">
+            <div class="text-center">
+                <p>&copy; 2026 Indian Heritage. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/quiz-data.js"></script>
+    <script src="js/quiz.js"></script>
+</body>
+</html>

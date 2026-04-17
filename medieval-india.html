@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medieval India - Indian Heritage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-landmark"></i> Indian Heritage
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                            Explore
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="ancient-india.html">Ancient India</a></li>
+                            <li><a class="dropdown-item active" href="medieval-india.html">Medieval India</a></li>
+                            <li><a class="dropdown-item" href="modern-india.html">Modern India</a></li>
+                            <li><a class="dropdown-item" href="monuments.html">Monuments</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Learn</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="flashcards.html">Flashcards</a></li>
+                            <li><a class="dropdown-item" href="map.html">Interactive Map</a></li>
+                            <li><a class="dropdown-item" href="quiz.html">Quiz</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); padding-top: 100px;">
+        <div class="container py-5">
+            <h1 class="display-4 fw-bold text-white mb-3">Medieval India</h1>
+            <p class="lead text-white">Witness the rise of Islamic kingdoms and the magnificent Mughal Empire</p>
+        </div>
+    </section>
+
+    <!-- Table of Contents -->
+    <section class="toc-section py-4 bg-light sticky-top" style="top: 56px; z-index: 99;">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="toc-scroll" id="toc">
+                        <a href="#overview" class="toc-link active">Overview</a>
+                        <a href="#sultanates" class="toc-link">Islamic Sultanates</a>
+                        <a href="#mughal" class="toc-link">Mughal Empire</a>
+                        <a href="#regional" class="toc-link">Regional Kingdoms</a>
+                        <a href="#culture" class="toc-link">Culture & Arts</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <section class="content-section py-5">
+        <div class="container">
+            <!-- Overview -->
+            <article id="overview" class="mb-5">
+                <h2 class="section-title mb-4"><i class="fas fa-chess-rook"></i> Overview of Medieval India</h2>
+                <p class="text-justify">Medieval India, spanning from the 8th to the 18th centuries, witnessed significant political, cultural, and religious transformations. This period saw the establishment of Islamic kingdoms, the rise and fall of various dynasties, and the eventual dominance of the Mughal Empire. The era was marked by constant military campaigns, cultural synthesis, and the emergence of Indo-Islamic architecture and art forms.</p>
+                
+                <p class="text-justify">The medieval period can be broadly divided into three phases: Early Medieval (8th-12th century), characterized by the rise of Islamic sultanates; Middle Medieval (13th-16th century), dominated by the Delhi Sultanate and regional kingdoms; and the Mughal Period (16th-18th century), which saw cultural and artistic flourishing alongside political consolidation.</p>
+
+                <div class="timeline-card mt-4">
+                    <h4>Medieval India Timeline</h4>
+                    <div class="timeline-item">
+                        <strong>711 CE:</strong> Muhammad bin Qasim's conquest of Sindh marks the beginning of Islamic presence in India
+                    </div>
+                    <div class="timeline-item">
+                        <strong>12th-13th Century:</strong> Rise of Delhi Sultanate and other Islamic kingdoms
+                    </div>
+                    <div class="timeline-item">
+                        <strong>1206 CE:</strong> Qutb-ud-din Aibak establishes Delhi Sultanate
+                    </div>
+                    <div class="timeline-item">
+                        <strong>1526 CE:</strong> Babur defeats Ibrahim Lodi, establishing Mughal Empire
+                    </div>
+                    <div class="timeline-item">
+                        <strong>1556-1605:</strong> Akbar's reign - golden age of Mughal Empire
+                    </div>
+                </div>
+            </article>
+
+            <!-- Islamic Sultanates -->
+            <article id="sultanates" class="mb-5">
+                <h2 class="section-title mb-4"><i class="fas fa-crown"></i> Islamic Sultanates</h2>
+                <p class="text-justify">The establishment of Islamic sultanates in India marked a major turning point in Indian history. These kingdoms brought new administrative systems, architectural styles, and cultural practices that would significantly influence Indian civilization.</p>
+
+                <h4 class="mt-4 mb-3">Delhi Sultanate (1206-1526 CE)</h4>
+                <p class="text-justify">The Delhi Sultanate was the first major Islamic kingdom in India. It consisted of five dynasties: the Slave Dynasty, Khalji, Tughlaq, Sayyid, and Lodi. The sultanate expanded Islamic rule across much of the Indian subcontinent and developed a sophisticated administrative system.</p>
+
+                <div class="row mt-4 mb-4">
+                    <div class="col-md-6 mb-3">
+                        <div class="dynasty-card">
+                            <h5>Slave Dynasty (1206-1290)</h5>
+                            <p><strong>Notable Rulers:</strong> Qutb-ud-din Aibak, Iltutmish, Razia Sultana</p>
+                            <p>Founded by Qutb-ud-din Aibak, this dynasty established the framework for Islamic rule in India. Iltutmish consolidated the sultanate, while Razia Sultana became one of India's few female rulers.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="dynasty-card">
+                            <h5>Khalji Dynasty (1290-1320)</h5>
+                            <p><strong>Notable Rulers:</strong> Alauddin Khalji, Malik Kafur</p>
+                            <p>Known for aggressive military expansion under Alauddin Khalji, who conquered territories as far south as the Deccan and implemented rigid administrative controls and economic policies.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="dynasty-card">
+                            <h5>Tughlaq Dynasty (1320-1414)</h5>
+                            <p><strong>Notable Rulers:</strong> Muhammad bin Tughlaq, Firoz Shah Tughlaq</p>
+                            <p>The longest-reigning dynasty, known for Muhammad bin Tughlaq's ambitious but often unsuccessful policies, and Firoz Shah's cultural patronage and administrative reforms.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="dynasty-card">
+                            <h5>Sayyid & Lodi Dynasties</h5>
+                            <p><strong>Period:</strong> 1414-1526</p>
+                            <p>These dynasties saw declining power and influence. The Lodi Dynasty was eventually overthrown by Babur in 1526, marking the end of the Delhi Sultanate and beginning of the Mughal Empire.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h4 class="mt-5 mb-3">Other Islamic Kingdoms</h4>
+                <div class="info-box">
+                    <div class="kingdom-item">
+                        <h6><i class="fas fa-gopuram"></i> Deccan Sultanates</h6>
+                        <p>The Bahmani Sultanate and later the Deccani sultanates (Adil Shahi, Nizam Shahi, etc.) dominated southern India. These kingdoms were known for their architectural achievements and cultural sophistication.</p>
+                    </div>
+                    <div class="kingdom-item">
+                        <h6><i class="fas fa-gopuram"></i> Bengal Sultanate</h6>
+                        <p>Ruled by various dynasties including the Bengal Sultanate, Bengal developed a distinct culture blending Hindu and Islamic influences. It became a center of scholarship and arts.</p>
+                    </div>
+                    <div class="kingdom-item">
+                        <h6><i class="fas fa-gopuram"></i> Gujarat Sultanate</h6>
+                        <p>An important maritime and trading kingdom known for its port cities and commercial networks extending to the Middle East and Africa.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Mughal Empire -->
+            <article id="mughal" class="mb-5">
+                <h2 class="section-title mb-4"><i class="fas fa-crown text-warning"></i> The Mughal Empire (1526-1857)</h2>
+                <p class="text-justify">The Mughal Empire represents the most powerful and culturally significant period of medieval India. Founded by Babur, a Central Asian warrior-king, the empire extended its control across most of the Indian subcontinent. The Mughals, particularly under emperors like Akbar, Shah Jahan, and Aurangzeb, left an indelible mark on Indian architecture, art, administration, and culture.</p>
+
+                <h4 class="mt-4 mb-3">Great Mughal Emperors</h4>
+                <div class="row">
+                    <div class="col-lg-6 mb-4">
+                        <div class="emperor-card">
+                            <h5><i class="fas fa-crown"></i> Babur (1526-1530)</h5>
+                            <p>Founder of the Mughal Empire, Babur defeated Ibrahim Lodi at the Battle of Panipat in 1526. He established the empire and laid the foundation for its administrative system.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 mb-4">
+                        <div class="emperor-card">
+                            <h5><i class="fas fa-crown"></i> Humayun (1530-1540, 1555-1556)</h5>
+                            <p>Though his reign was interrupted by Sher Shah Suri, Humayun regained the throne and expanded the empire. He was known for his artistic patronage and library.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 mb-4">
+                        <div class="emperor-card">
+                            <h5><i class="fas fa-crown text-danger"></i> Akbar (1556-1605)</h5>
+                            <p><strong>The greatest Mughal emperor.</strong> Akbar's reign saw unprecedented expansion, administrative reforms, and cultural synthesis. He promoted religious tolerance and established an efficient bureaucratic system. His capital Fatehpur Sikri became a center of learning and arts.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 mb-4">
+                        <div class="emperor-card">
+                            <h5><i class="fas fa-crown"></i> Jahangir (1605-1627)</h5>
+                            <p>Known for his patronage of arts and architecture. The Mughal miniature paintings flourished under his rule. He was also known for his court intrigues and the influence of Nur Jahan.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 mb-4">
+                        <div class="emperor-card">
+                            <h5><i class="fas fa-crown"></i> Shah Jahan (1627-1658)</h5>
+                            <p>Builder of the Taj Mahal and other architectural marvels. His reign is considered the height of Mughal architecture and artistic achievement. The empire reached its peak in terms of wealth and territorial extent.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 mb-4">
+                        <div class="emperor-card">
+                            <h5><i class="fas fa-crown"></i> Aurangzeb (1658-1707)</h5>
+                            <p>The last great Mughal emperor. He expanded the empire to its greatest territorial extent but his rigid policies and constant military campaigns led to economic strain and weakening of the empire.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h4 class="mt-5 mb-3">Mughal Administration</h4>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="admin-feature">
+                            <h6><i class="fas fa-scroll"></i> Centralized Bureaucracy</h6>
+                            <p>A well-organized administrative system with clear hierarchies and defined responsibilities. The empire was divided into provinces (Subas) managed by governors.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="admin-feature">
+                            <h6><i class="fas fa-coins"></i> Revenue System</h6>
+                            <p>The Mansabdari system rewarded military and administrative officials with land grants. Revenue collection was systematized and standardized across the empire.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="admin-feature">
+                            <h6><i class="fas fa-handshake"></i> Religious Tolerance</h6>
+                            <p>Under Akbar, religious tolerance was a cornerstone of policy. Hindus served in high administrative positions and various religious practices were respected.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="admin-feature">
+                            <h6><i class="fas fa-military"></i> Military System</h6>
+                            <p>A well-organized army with cavalry, infantry, and artillery. Military prowess was highly valued and rewarded with positions and land grants.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Regional Kingdoms -->
+            <article id="regional" class="mb-5">
+                <h2 class="section-title mb-4"><i class="fas fa-map"></i> Regional Kingdoms and Dynasties</h2>
+                <p class="text-justify">While Islamic sultanates dominated northern India, various regional Hindu kingdoms and dynasties flourished in different parts of the subcontinent during the medieval period. These kingdoms maintained their distinct cultural identities while coexisting with Islamic powers.</p>
+
+                <div class="regional-grid">
+                    <div class="regional-card">
+                        <h5><i class="fas fa-gopuram"></i> Rajput Kingdoms</h5>
+                        <p>Powerful warrior kingdoms in Rajasthan and central India. Famous for their chivalry and resistance against Islamic invasions. The Mewar, Marwar, and other kingdoms preserved Hindu culture and traditions.</p>
+                    </div>
+                    <div class="regional-card">
+                        <h5><i class="fas fa-gopuram"></i> Vijayanagara Empire</h5>
+                        <p>A great Hindu empire in the Deccan (1336-1646 CE) that served as a bulwark against Islamic expansion. Known for its architectural achievements, literature, and administrative capabilities.</p>
+                    </div>
+                    <div class="regional-card">
+                        <h5><i class="fas fa-gopuram"></i> Maratha Empire</h5>
+                        <p>Rose to prominence in the 17th century. Under Shivaji, they established a strong military and administrative system. Later, the Maratha Confederacy became a major power challenging Mughal authority.</p>
+                    </div>
+                    <div class="regional-card">
+                        <h5><i class="fas fa-gopuram"></i> Sikh Kingdoms</h5>
+                        <p>In Punjab, Sikh communities gradually developed political and military power. Later, they established kingdoms that controlled significant territories and resisted Mughal and Afghan invasions.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Culture & Arts -->
+            <article id="culture" class="mb-5">
+                <h2 class="section-title mb-4"><i class="fas fa-palette"></i> Culture, Arts & Architecture</h2>
+                <p class="text-justify">Medieval India witnessed a fascinating blend of Hindu and Islamic cultures, resulting in unique architectural styles, art forms, and literary traditions. This cultural synthesis created some of the world's most magnificent monuments and artistic expressions.</p>
+
+                <h4 class="mt-4 mb-3">Indo-Islamic Architecture</h4>
+                <div class="row mb-4">
+                    <div class="col-md-6 mb-3">
+                        <div class="culture-card">
+                            <h6><i class="fas fa-gopuram"></i> Early Islamic Style</h6>
+                            <p>Characterized by arches, domes, and minarets. Examples include the Qutb Minar and early Delhi mosques. The style showed Persian and Central Asian influences.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="culture-card">
+                            <h6><i class="fas fa-gopuram"></i> Mughal Architecture</h6>
+                            <p>A sophisticated synthesis of Persian, Central Asian, and Indian architectural traditions. Characterized by symmetry, intricate inlay work, and beautiful gardens. Examples: Taj Mahal, Red Fort.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h4 class="mt-4 mb-3">Arts & Literature</h4>
+                <div class="achievements-list">
+                    <div class="achievement">
+                        <h6><i class="fas fa-book"></i> Persian Literature</h6>
+                        <p>Persian became the language of the Mughal court. Poets like Amir Khusrau contributed significantly to Indian literature, blending Persian and Indian traditions.</p>
+                    </div>
+                    <div class="achievement">
+                        <h6><i class="fas fa-paint-brush"></i> Mughal Miniature Painting</h6>
+                        <p>Detailed and colorful paintings depicting court scenes, battles, and nature. These paintings combined Persian techniques with Indian themes and became highly sophisticated under emperors like Jahangir and Shah Jahan.</p>
+                    </div>
+                    <div class="achievement">
+                        <h6><i class="fas fa-music"></i> Music & Dance</h6>
+                        <p>New musical forms like Hindustani classical music evolved. Dances like Kathak developed with court patronage. Court musicians and dancers were highly respected.</p>
+                    </div>
+                    <div class="achievement">
+                        <h6><i class="fas fa-scroll"></i> Urdu Development</h6>
+                        <p>Urdu evolved as a blend of Persian, Turkish, Arabic, and Indian languages. It became the language of courts and literature, contributing significantly to medieval Indian intellectual life.</p>
+                    </div>
+                </div>
+
+                <h4 class="mt-5 mb-3">Famous Medieval Structures</h4>
+                <div class="monuments-showcase">
+                    <div class="monument">
+                        <h6>Taj Mahal (1632-1653)</h6>
+                        <p>Built by Shah Jahan for his wife Mumtaz Mahal. A white marble monument representing the height of Mughal architectural achievement.</p>
+                    </div>
+                    <div class="monument">
+                        <h6>Red Fort (1638-1648)</h6>
+                        <p>Built by Shah Jahan in Delhi. A massive fortified palace complex with red sandstone walls, featuring beautiful gardens and buildings.</p>
+                    </div>
+                    <div class="monument">
+                        <h6>Jama Masjid (1644-1658)</h6>
+                        <p>Built by Shah Jahan in Delhi. One of the largest mosques in India, capable of accommodating 25,000 worshippers.</p>
+                    </div>
+                    <div class="monument">
+                        <h6>Qutb Minar (1193)</h6>
+                        <p>Built by Qutb-ud-din Aibak. A towering minaret representing the early Islamic architecture in India.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Great Rulers of Medieval India (NEW) -->
+            <article id="rulers" class="mb-5 reveal-on-scroll">
+                <h2 class="section-title mb-4"><i class="fas fa-crown"></i> Great Rulers of Medieval India</h2>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="featured-card h-100">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Akbar_Shahanshah.jpg/300px-Akbar_Shahanshah.jpg" alt="Akbar" class="img-fluid rounded mb-3" loading="lazy">
+                            <h4>Akbar the Great (1556–1605)</h4>
+                            <p>Third Mughal Emperor who expanded the empire across most of the Indian subcontinent. Known for his policy of religious tolerance — abolished the jizya tax on non-Muslims and founded Din-i-Ilahi, a syncretic faith.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="featured-card h-100">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Krishnadevaraya.jpg/300px-Krishnadevaraya.jpg" alt="Krishnadevaraya" class="img-fluid rounded mb-3" loading="lazy">
+                            <h4>Krishnadevaraya (1509–1529)</h4>
+                            <p>The greatest ruler of the Vijayanagara Empire. A patron of arts, he himself was a poet in Telugu and Sanskrit. His reign is considered the golden age of Telugu literature and South Indian architecture.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="featured-card h-100">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Rajaraja_I.jpg/300px-Rajaraja_I.jpg" alt="Rajaraja Chola" class="img-fluid rounded mb-3" loading="lazy">
+                            <h4>Rajaraja Chola I (985–1014)</h4>
+                            <p>One of India's greatest emperors. Built the magnificent Brihadeeswarar Temple at Thanjavur (UNESCO site) and extended Chola influence across South India, Sri Lanka, and maritime Southeast Asia.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="featured-card h-100">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Shivaji_British_Museum.jpg/300px-Shivaji_British_Museum.jpg" alt="Shivaji" class="img-fluid rounded mb-3" loading="lazy">
+                            <h4>Chhatrapati Shivaji (1630–1680)</h4>
+                            <p>Founder of the Maratha Empire. A master of guerrilla warfare, he established a progressive civil administration and defended Hindu traditions against Mughal expansion.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="featured-card h-100">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Razia_sultan.jpg/300px-Razia_sultan.jpg" alt="Razia Sultana" class="img-fluid rounded mb-3" loading="lazy">
+                            <h4>Razia Sultana (1236–1240)</h4>
+                            <p>The first and only female ruler of the Delhi Sultanate. Daughter of Iltutmish, she was a skilled administrator who abandoned the veil, wore trousers, and led her armies into battle personally.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="featured-card h-100">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Rana_Pratap_Singh.jpg/300px-Rana_Pratap_Singh.jpg" alt="Maharana Pratap" class="img-fluid rounded mb-3" loading="lazy">
+                            <h4>Maharana Pratap (1540–1597)</h4>
+                            <p>The valiant Rajput ruler of Mewar who refused to submit to Mughal rule. The Battle of Haldighati (1576) against Akbar's forces has become legendary in Indian history for its courage.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Call to Action -->
+            <div class="cta-section mt-5 p-4 bg-light rounded">
+                <h4>Test Your Knowledge!</h4>
+                <p>Now that you've learned about Medieval India, test yourself with our quizzes.</p>
+                <a href="quiz.html?topic=medieval" class="btn btn-primary">Take Medieval India Quiz</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5 bg-dark text-white mt-5">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-md-3 mb-4">
+                    <h5>About</h5>
+                    <p>Indian Heritage is an educational platform dedicated to preserving and sharing India's rich cultural legacy.</p>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="ancient-india.html" class="text-decoration-none text-light">Ancient India</a></li>
+                        <li><a href="medieval-india.html" class="text-decoration-none text-light">Medieval India</a></li>
+                        <li><a href="modern-india.html" class="text-decoration-none text-light">Modern India</a></li>
+                        <li><a href="quiz.html" class="text-decoration-none text-light">Quiz</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Resources</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-decoration-none text-light">About Us</a></li>
+                        <li><a href="contact.html" class="text-decoration-none text-light">Contact</a></li>
+                        <li><a href="#" class="text-decoration-none text-light">Privacy Policy</a></li>
+                        <li><a href="#" class="text-decoration-none text-light">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Follow Us</h5>
+                    <div class="social-links">
+                        <a href="#" class="text-decoration-none text-light me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-decoration-none text-light me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-decoration-none text-light me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-decoration-none text-light"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-white">
+            <div class="text-center">
+                <p>&copy; 2026 Indian Heritage. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/scroll-spy.js"></script>
+</body>
+</html>
